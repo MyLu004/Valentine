@@ -1,0 +1,105 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>To my dearest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link rel="icon" type="image/png" href="snoopyIcon.png">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Quattrocento:wght@400;700&family=Quicksand:wght@300..700&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+  <style>
+    body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;   /* vertical center */
+    align-items: center;       /* horizontal center */
+    text-align: center;
+    font-family: 'Quicksand', sans-serif;
+    background: #800e13;
+    }
+
+    #gameContainer {
+      display: none;
+      margin-top: 30px;
+    }
+
+    button {
+      padding: 15px 30px;
+      font-size: 20px;
+      cursor: pointer;
+      border-radius: 10px;
+      border: none;
+      background: #b23a48;
+      color: white;
+       font-family: 'quicksand', sans-serif;
+       font-weight: bold ;
+    }
+
+    button:hover {
+      background: #ff6f9c;
+    } 
+
+    h1{
+        color: white;
+        font-size: 80px;
+    }
+    p{
+        color: white;
+        font-size: 30px;
+        font-family: 'quicksand', sans-serif;
+    }
+
+
+    .snoopy {
+      width: 300px;
+      height: auto;
+      border-radius: 50%;
+ 
+    }
+
+    #introGif {
+  margin-bottom: 30px;  /* space between gif and button */
+}
+  </style>
+</head>
+
+<body>
+
+  <h1> For My Favorite Person 🌼</h1>
+  <img id="introGif" src="./snoopy.gif"  class="snoopy" />
+
+
+  <button id="playBtn">Play</button>
+
+  <div id="gameContainer">
+    <!-- PASTE THE ENTIRE EMBED CODE HERE -->
+<div style="width: 480px; margin: 0 auto;">
+  <!-- <p id="loadingText">Loading something special for you... 💖</p> -->
+
+  <iframe
+    src="https://arcade.makecode.com/---run?id=S74442-51825-38432-75496"
+    width="480"
+    height="580"
+    frameborder="0"
+    allowfullscreen
+    allow="autoplay; fullscreen"
+    sandbox="allow-scripts allow-same-origin allow-popups allow-forms">
+  </iframe>
+</div>   
+  </div>
+
+<script>
+  document.getElementById("playBtn").onclick = function () {
+    document.getElementById("gameContainer").style.display = "block";
+    document.getElementById("playBtn").style.display = "none";
+    document.getElementById("introGif").style.display = "none";
+    // document.getElementById("loadingText").style.display = "block";
+
+  };
+</script>
+
+</body>
+</html>
